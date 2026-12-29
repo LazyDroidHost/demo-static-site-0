@@ -1,7 +1,7 @@
 # LazyDroidHost demo 0
 
 A tiny website with a big **0** in violet. Together with [demo 1](https://github.com/LazyDroidHost/demo-static-site-1) and [demo 2](https://github.com/LazyDroidHost/demo-static-site-2), it tests several websites on one phone with
-[LazyDroidHost](https://github.com/LazyDroidHost/lazy-droid-hosting). The number and the color show which website
+[LazyDroidHost](https://github.com/LazyDroidHost/lazy-droid-host). The number and the color show which website
 answered.
 
 For a real example with a build step, see the
